@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="PiarFlow — простой и безопасный способ продвигать Telegram-каналы, чаты, ботов и реферальные ссылки.">
+  <title>PiarFlow — продвижение в Telegram</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1220;--panel:#121e31;--muted:#a9b7cb;--text:#f4f7fb;--blue:#5b9cff;--cyan:#5be0d0;--line:#263750}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 85% -10%,#18385b 0%,transparent 60%),var(--bg);color:var(--text);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{padding:24px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:20px;letter-spacing:.2px}
+    .logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#071321;font-weight:900}
+    .nav a.link{color:var(--muted);font-size:14px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:13px;background:linear-gradient(135deg,var(--blue),#7c83ff);color:#071321;font-weight:800;box-shadow:0 10px 30px #477de633;transition:transform .2s,filter .2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:#1b2b42;color:var(--text);border:1px solid var(--line);box-shadow:none}
+    .hero{padding:78px 0 66px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+    .tag{display:inline-flex;align-items:center;gap:8px;color:var(--cyan);background:#12333a;border:1px solid #20515a;padding:6px 11px;border-radius:99px;font-size:13px;font-weight:700}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.05;letter-spacing:-2px;margin:20px 0}
+    .lead{font-size:18px;color:var(--muted);max-width:620px;margin:0 0 28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.hint{font-size:12px;color:#8292a9;margin-top:14px}
+    .visual{background:linear-gradient(145deg,#172943,#101a2b);border:1px solid var(--line);border-radius:26px;padding:26px;box-shadow:0 25px 80px #0005;position:relative;overflow:hidden}
+    .visual:before{content:"";position:absolute;width:220px;height:220px;background:#4d9dff22;filter:blur(35px);right:-70px;top:-70px;border-radius:50%}
+    .mocktop{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;border-bottom:1px solid var(--line);padding-bottom:17px}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--cyan)}
+    .mockitem{position:relative;display:flex;gap:14px;align-items:center;padding:17px 0;border-bottom:1px solid #263750}
+    .mockicon{width:44px;height:44px;border-radius:14px;background:#243b5a;display:grid;place-items:center;font-size:21px}
+    .mockitem b{display:block}.mockitem small{color:var(--muted)}
+    .pill{margin-left:auto;font-size:11px;color:var(--cyan);background:#12333a;padding:5px 9px;border-radius:99px}
+    section{padding:55px 0}.section-title{text-align:center;font-size:clamp(27px,4vw,38px);margin:0 0 12px}.section-sub{text-align:center;color:var(--muted);max-width:650px;margin:0 auto 32px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#111d2e;border:1px solid var(--line);border-radius:19px;padding:23px}
+    .card .emoji{font-size:27px}.card h3{margin:12px 0 6px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}.step{padding:20px;border-left:2px solid #345477;background:linear-gradient(90deg,#14243a,transparent);border-radius:0 14px 14px 0}
+    .step b{display:block;margin-bottom:6px}.num{color:var(--cyan);font-weight:900;font-size:13px;letter-spacing:1px}
+    .safety{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;background:#101d2e;border:1px solid var(--line);border-radius:22px;padding:28px}
+    .safety ul{padding-left:20px;color:var(--muted);margin:10px 0}.safety li{margin:8px 0}
+    .cta{text-align:center;padding:45px 20px;border-radius:25px;background:linear-gradient(120deg,#183d62,#24376a);border:1px solid #34547d}
+    .cta h2{font-size:clamp(27px,4vw,40px);margin:0 0 10px}.cta p{color:#d0dced;margin:0 auto 22px;max-width:600px}
+    footer{padding:30px 0;color:#8292a9;font-size:13px;border-top:1px solid #1c2a3d;margin-top:55px}
+    footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:45px;gap:30px}.cards,.steps{grid-template-columns:1fr}.safety{grid-template-columns:1fr}.nav .link{display:none}}
+  </style>
+  <!-- Yandex Autoplacement 20602688 -->
+  <script src="https://yandex.ru/ads/system/context.js" async></script>
+  <script data-page-id="20602688" src="https://yandex.ru/ads/system/ap-loader.js" async></script>
+</head>
+<body>
+<header class="wrap">
+  <nav class="nav">
+    <a class="brand" href="#"><span class="logo">P</span> PiarFlow</a>
+    <a class="link" href="#how">Как это работает</a>
+    <a class="link" href="#safety">Безопасность</a>
+    <a class="btn" href="https://t.me/PiarFlowBot?start=_tgr_Gp1XlzM5MjRi" target="_blank" rel="noopener noreferrer">Открыть бота ↗</a>
+  </nav>
+</header>
+<main>
+  <div class="wrap hero">
+    <div>
+      <span class="tag">✦ Продвижение в Telegram</span>
+      <h1>Расскажи о своём проекте.<br><span style="color:var(--cyan)">Найди свою аудиторию.</span></h1>
+      <p class="lead">Продвигай Telegram-каналы, чаты, ботов и реферальные предложения в одном месте. Просто начни с бота PiarFlow.</p>
+      <div class="actions">
+        <a class="btn" href="https://t.me/PiarFlowBot?start=_tgr_Gp1XlzM5MjRi" target="_blank" rel="noopener noreferrer">Перейти в PiarFlow Bot ↗</a>
+        <a class="btn secondary" href="#how">Узнать подробнее</a>
+      </div>
+      <div class="hint">Не обещаем мгновенный рост — результат зависит от предложения и аудитории.</div>
+    </div>
+    <div class="visual" aria-label="Пример категорий продвижения">
+      <div class="mocktop"><span class="dot"></span> Возможности продвижения</div>
+      <div class="mockitem"><div class="mockicon">📢</div><div><b>Telegram-каналы</b><small>Расскажи о своём контенте</small></div><span class="pill">КАНАЛЫ</span></div>
+      <div class="mockitem"><div class="mockicon">💬</div><div><b>Чаты и сообщества</b><small>Найди заинтересованных участников</small></div><span class="pill">ЧАТЫ</span></div>
+      <div class="mockitem"><div class="mockicon">🤖</div><div><b>Telegram-боты</b><small>Покажи полезный инструмент</small></div><span class="pill">БОТЫ</span></div>
+      <div class="mockitem" style="border:0"><div class="mockicon">🎁</div><div><b>Реферальные ссылки</b><small>Делись предложениями прозрачно</small></div><span class="pill">РЕФЕРАЛЫ</span></div>
+    </div>
+  </div>
+
+  <section class="wrap">
+    <h2 class="section-title">Что можно продвигать?</h2>
+    <p class="section-sub">Поделись тем, что действительно может быть полезно другим пользователям Telegram.</p>
+    <div class="cards">
+      <article class="card"><div class="emoji">📣</div><h3>Каналы</h3><p>Новости, обучение, творчество, тематические подборки и авторский контент.</p></article>
+      <article class="card"><div class="emoji">👥</div><h3>Чаты</h3><p>Сообщества по интересам, обсуждения и места для общения.</p></article>
+      <article class="card"><div class="emoji">🤖</div><h3>Боты</h3><p>Полезные сервисы, инструменты и автоматизация повседневных задач.</p></article>
+      <article class="card"><div class="emoji">🔗</div><h3>Реферальные ссылки</h3><p>Понятно объясняй условия, выгоду и наличие реферального вознаграждения.</p></article>
+      <article class="card"><div class="emoji">✨</div><h3>Новые проекты</h3><p>Познакомь аудиторию с запуском, обновлением или интересной идеей.</p></article>
+      <article class="card"><div class="emoji">🎯</div><h3>Целевая аудитория</h3><p>Старайся размещать предложения там, где они уместны и ожидаемы.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap" id="how">
+    <h2 class="section-title">Три простых шага</h2>
+    <p class="section-sub">Начни через Telegram-бота — он откроется по кнопке ниже.</p>
+    <div class="steps">
+      <div class="step"><span class="num">ШАГ 01</span><b>Открой бота</b><span style="color:var(--muted);font-size:14px">Перейди в PiarFlow и ознакомься с доступными функциями.</span></div>
+      <div class="step"><span class="num">ШАГ 02</span><b>Подготовь публикацию</b><span style="color:var(--muted);font-size:14px">Добавь понятное описание и правильную ссылку на свой проект.</span></div>
+      <div class="step"><span class="num">ШАГ 03</span><b>Продвигай ответственно</b><span style="color:var(--muted);font-size:14px">Следуй правилам сервиса и не рассылай рекламу без согласия.</span></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="safety">
+    <div class="safety">
+      <div><span class="tag">🛡️ Ответственное продвижение</span><h2 style="font-size:30px;line-height:1.2;margin:16px 0 8px">Безопасность — прежде всего</h2><p style="color:var(--muted);margin:0">Реклама должна быть честной, уместной и не мешать другим пользователям.</p></div>
+      <ul>
+        <li>Не отправляй массовые личные сообщения без согласия получателей.</li>
+        <li>Не используй обманные заголовки, фальшивые отзывы и накрученные показатели.</li>
+        <li>Не рекламируй мошенничество, вредоносные файлы или запрещённые товары и услуги.</li>
+        <li>Указывай условия реферальных программ и возможное вознаграждение.</li>
+        <li>Проверяй ссылки перед публикацией и уважай правила Telegram.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="cta">
+      <h2>Готов рассказать о своём проекте?</h2>
+      <p>Открой PiarFlow Bot в Telegram и посмотри, какие возможности продвижения доступны.</p>
+      <a class="btn" href="https://t.me/PiarFlowBot?start=_tgr_Gp1XlzM5MjRi" target="_blank" rel="noopener noreferrer">Запустить PiarFlow Bot ↗</a>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 PiarFlow. Информационная страница.</span><span>Продвигай честно. Уважай аудиторию.</span></div></footer>
+</body>
+</html>
